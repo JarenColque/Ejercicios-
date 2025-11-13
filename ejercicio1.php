@@ -69,6 +69,18 @@
         break;
     }
 ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="est1.css">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
 <h1>
     Horario: <?=$dia_sel?>
 </h1>
